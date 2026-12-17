@@ -14,7 +14,7 @@ Licence: MIT (LICENSE carries the upstream text). Source: https://github.com/Cay
 authors = ["CayMac", "sparticle"]
 api = "0.2"
 side = "client"
-capabilities = []
+capabilities = ["registries"]
 
 [native]
 game = "26.3"
